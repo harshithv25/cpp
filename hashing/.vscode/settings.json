@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "*.dbclient-js": "javascript",
+        "*.js": "javascript",
+        "*.jsx": "javascriptreact",
+        "ostream": "cpp"
+    }
+}
